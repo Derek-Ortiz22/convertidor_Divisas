@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Convertidor de Divisas</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1> Convertidor de Divisas</h1>
+  <div class="contenedor">
+    <input type="number" id="cantidad" placeholder="Cantidad: Ejemplo 500 MXN">
+    <select id="monedaOrigen">
+      <option value="MXN">Peso</option>
+      <option value="USD">Dólar</option>
+      <option value="EUR">Euro</option>
+      <option value="JPY">Yen</option>
+    </select>
+
+    <select id="monedaDestino">
+      <option value="USD">Dólar</option>
+      <option value="MXN">Peso</option>
+      <option value="EUR">Euro</option>
+      <option value="JPY">Yen</option>
+    </select>
+
+    <button id="convertir">Convercion</button>
+    <h2 id="resultado"></h2>
+  </div>
+  <script src="JS/miScript.js"></script>
+</body>
+</html>
+ 
